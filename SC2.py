@@ -4,6 +4,6 @@
 # ANS
 num = int(input("Enter a number: ")) #Enter user number
 if num % 2 == 0: #divide by 2 to check even or odd 
-    print("Even") #print even if true 
+    print("The number is even") #print even if true 
 else:
-    print("Odd") #print odd if false 
+    print("The number is odd") #print odd if false 

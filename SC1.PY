@@ -5,4 +5,4 @@
 
 # ANS
 mylist=[12,45,67,23,89] #List of 5 numbers 
-print(max(mylist)) #print maximum number from the list
+print("Maximum number is:", max(mylist)) #print maximum number from the list

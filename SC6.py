@@ -3,13 +3,17 @@
 
 
 #Ans
-class Car: #Define class car 
-    def __init__(self, brand, year): #Constructor with brand and year as inputs
+# Define the Car class
+class Car:
+    def __init__(self, brand, year):
         self.brand = brand
         self.year = year
-        print("Brand:", self.brand) #print brand
-        print("Year:", self.year)   #print year
+        print("Brand:", self.brand)
+        print("Year:", self.year)
 
-# Create an object of the class
-car1 = Car("Toyota", 2020)
-car1.show_info()
+
+# Create an object of the Car class
+car1 = Car("Toyota", 2022)
+# You can create more car objects if needed
+car2 = Car("Honda", 2020)
+car3 = Car("Ford", 2018)

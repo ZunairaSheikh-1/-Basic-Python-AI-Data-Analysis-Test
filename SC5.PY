@@ -4,20 +4,23 @@
 # Then, create an object of the class and call the method.
 
 #Ans 
-class student: #Define class student 
+# Define the Student class
+class Student:
     def __init__(self, name, age):
         self.name = name
         self.age = age
 
+    # Method to show student info
     def show_info(self):
         print("Name:", self.name)
         print("Age:", self.age)
 
-# Create an object of the class
-student1 = student("Zunni", 20)
+
+# Create an object of the Student class
+student1 = Student("Zunaira", 18)
+
 # Call the method
 student1.show_info()
-
-# # add 1 student 
-# student2=student("Hamza",22)
-# student2.show_info()
+# You can create more student objects if needed
+student2 = Student("Ali", 22)
+student2.show_info()

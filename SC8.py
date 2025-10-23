@@ -3,11 +3,15 @@
 
 
 # Ans
-import pandas as pd #import pandas libarary 
-data =pd.read_csv("students.csv") #Load Csv file 
-#Calculate mean and median of marks column 
-mean_marks = data['Marks'].mean() #Calculate mean
-#Calculate median
-median_marks = data['Marks'].median()
-print("Mean of Marks:", mean_marks) 
+import pandas as pd
+
+# Read the dataset
+df = pd.read_csv("students.csv")
+
+# Calculate mean and median of the 'Marks' column
+mean_marks = df['Marks'].mean()
+median_marks = df['Marks'].median()
+
+# Print results
+print("Mean of Marks:", mean_marks)
 print("Median of Marks:", median_marks)

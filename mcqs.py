@@ -15,13 +15,13 @@ Ans B
 7. Which algorithm is commonly used for classification tasks?
  Ans C
 8. What is the purpose of training data in AI?
-Ans A 
+Ans B
 9. Which of the following is an example of AI in daily life?
 Ans A
 10. What library is most used for Machine Learning in Python?
 Ans B
 Section C: Data Analysis
- What is the main use of Pandas library?
+11- What is the main use of Pandas library?
 Ans B
 12. Which function shows the first 5 rows of a DataFrame?
 Ans A 
